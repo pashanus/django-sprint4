@@ -1,1 +1,16 @@
-# django_sprint4
+# Блогикум
+
+Проект Django с публикациями, изображениями, пользователями и комментариями.
+
+## Запуск
+
+1. Создать виртуальное окружение и установить зависимости: `python -m venv venv`, затем `python -m pip install -r requirements.txt` в активированном окружении.
+2. Выполнить `python blogicum/manage.py migrate`.
+3. При необходимости загрузить демонстрационные данные: `python blogicum/manage.py loaddata db.json`.
+4. Создать администратора: `python blogicum/manage.py createsuperuser`.
+5. Запустить сервер: `python blogicum/manage.py runserver`.
+6. Открыть http://127.0.0.1:8000/ в браузере.
+
+Команда проверки из корневой папки: `python -m pytest`.
+
+Папки static, static_dev и html исключены из Git по требованию преподавателя. Файлы static включены в локальный архив для запуска. Файлы базы данных, медиа и отправленных писем в архив не входят.
